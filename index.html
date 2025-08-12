@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DON</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img class="nav-img" src="Peter griffin.png" style="width: 3%;">
+    <h1>PLIPKART</h1>
+    <input type="text" id="search-bar" placeholder="Search products..." oninput="searchProducts()" />
+    <div id="cart">
+      🛒 Cart: <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="product-list">
+      <div class="product">
+        <img src="Niresh.jpg" alt="Niresh"/>
+        <h2>Niresh</h2>
+        <p>$2499</p>
+        <button onclick="addToCart('Niresh', 2999)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Nishall.jpg" alt="Nishall"/>
+        <h2>Nisholl</h2>
+        <p>$0.99</p>
+        <button onclick="addToCart('Nisholl', 9.99)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Imran.jpg" alt="Imran"/>
+        <h2>Imran</h2>
+        <p>$3999</p>
+        <button onclick="addToCart('Imran', 3999)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Ram.jpg" alt="Ram"/>
+        <h2>Ram Kumar</h2>
+        <p>$999</p>
+        <button onclick="addToCart('Ram', 999)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Praveen.jpg" alt="Ram"/>
+        <h2>Praveen G</h2>
+        <p>$69</p>
+        <button onclick="addToCart('GD', 69)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Madhan.jpg" alt="Ram"/>
+        <h2>Man Madhan</h2>
+        <p>$99999</p>
+        <button onclick="addToCart('madhan', 99999)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="smart.jpg" alt="Ram"/>
+        <h2>Samuel Smart</h2>
+        <p>$1</p>
+        <button onclick="addToCart('Smart', 1)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="Sandha.jpg" alt="Ram"/>
+        <h2>Sandha Ruban</h2>
+        <p>$7499</p>
+        <button onclick="addToCart('sandha', 7499)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="raju.jpg" alt="Ram"/>
+        <h2>Kalai</h2>
+        <p>$599</p>
+        <button onclick="addToCart('kalai', 599)">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
